@@ -61,7 +61,7 @@ We also attach a ChatBot model for user reference.
 3. You can have the training job done much faster with a <a href=https://www.nvidia.com/en-us/data-center/dgx-1/>DGX-1 server</a>.
 4. Word vector is 4096. A word not in our vocabulary is replaced by '_'.
 5. Our ChatBot is sensitive to the symbol. Please don't forget your symbol at the end of the sentence.
-5. Our model is GAN.
+6. Our model is GAN.
 
 ### Execution steps
 Host: convert TF model into UFF format
