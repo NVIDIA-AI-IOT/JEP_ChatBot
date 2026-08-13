@@ -103,6 +103,7 @@ def readCornellPair(dataset, maxline, maxlen, maxvoc):
                 filtered_lineB.append('_undefined')
 
         if valid: filtered_zip.append(zip(filtered_lineA,filtered_lineB))
+    fp.close()
     myprint("[ChatBot] generate word map, maxvoc="+str(maxvoc)+", len="+str(len(filtered_zip)))
     return filtered_zip, wordmap, inv_wordmap
 
