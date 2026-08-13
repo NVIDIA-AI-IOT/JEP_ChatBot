@@ -39,7 +39,7 @@ if len(sys.argv) < 3:
     sys.exit(0)
 
 
-with open(sys.argv[1]) as f:
+with open(sys.argv[1], 'rb') as f:
     wmap, iwmap = pickle.load(f)
 Parser.runtimeLoad(wmap, iwmap)
 print '[ChatBot] load word map from '+sys.argv[1]
