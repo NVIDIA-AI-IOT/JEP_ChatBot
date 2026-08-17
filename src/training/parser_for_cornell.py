@@ -48,13 +48,17 @@ for pairs in conversation:
 
     if len(p) < 2: continue
     for i in range(len(p)-1):
+        a = ''
+        b = ''
         for line in lines:
             if p[i] in line:
-                a = line.split(' +++$+++ ')[4].replace('\n','')
+                parts = line.split(' +++$+++ ')
+                a = parts[4].replace('\n', '') if len(parts) >= 5 else parts[-1].replace('\n', '')
                 break
         for line in lines:
             if p[i+1] in line:
-                b = line.split(' +++$+++ ')[4].replace('\n','')
+                parts = line.split(' +++$+++ ')
+                b = parts[4].replace('\n', '') if len(parts) >= 5 else parts[-1].replace('\n', '')
 	        break
 
         if len(a) < 4: continue
